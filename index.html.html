@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store - Tecnología al mejor precio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #f4f4f4; color: #333; line-height: 1.6; }
+        header { background: #111; color: white; padding: 40px 0; text-align: center; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-top: 40px; }
+        .product-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .product-card:hover { transform: translateY(-8px); }
+        .product-card img { width: 100%; height: 220px; object-fit: cover; }
+        .product-info { padding: 20px; }
+        .product-info h3 { font-size: 1.3em; margin-bottom: 10px; }
+        .product-info .price { color: #007BFF; font-weight: bold; font-size: 1.2em; margin-top: 10px; }
+        .contact-form { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-top: 50px; }
+        .contact-form h2 { margin-bottom: 20px; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .form-group input, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; }
+        .btn { background: #007BFF; color: white; padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer; font-size: 1em; }
+        .btn:hover { background: #0056b3; }
+        footer { text-align: center; padding: 30px; background: #111; color: white; margin-top: 50px; }
+        .whatsapp { position: fixed; bottom: 20px; right: 20px; background: #25D366; color: white; padding: 15px 20px; border-radius: 50px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); text-decoration: none; font-weight: bold; z-index: 1000; }
+        .whatsapp:hover { background: #1ebe57; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Digital Store</h1>
+    <p>Tecnología al alcance de todos</p>
+</header>
+
+<div class="container">
+    <h2>Productos Destacados</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=80" alt="Teléfonos">
+            <div class="product-info">
+                <h3>iPhone 15 Pro</h3>
+                <p>El último en tecnología Apple, con cámara de 48MP.</p>
+                <div class="price">$999</div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=800&q=80" alt="Laptops">
+            <div class="product-info">
+                <h3>MacBook Air M3</h3>
+                <p>Ultra ligera y potente para trabajo y estudio.</p>
+                <div class="price">$1,299</div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=800&q=80" alt="Audífonos">
+            <div class="product-info">
+                <h3>Sony WH-1000XM5</h3>
+                <p>Cancelación de ruido líder en la industria.</p>
+                <div class="price">$349</div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=800&q=80" alt="Impresoras">
+            <div class="product-info">
+                <h3>HP LaserJet Pro</h3>
+                <p>Impresión láser rápida y eficiente para oficina.</p>
+                <div class="price">$199</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2>¿Quieres más información?</h2>
+        <form id="contactForm">
+            <div class="form-group">
+                <label>Nombre:</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+                <label>Correo electrónico:</label>
+                <input type="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label>Mensaje:</label>
+                <textarea name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar mensaje</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Digital Store - Todos los derechos reservados.</p>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="whatsapp" href="https://wa.me/1234567890" target="_blank">
+    <i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+
+<script>
+    // Enviar formulario (simulado)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('¡Gracias por tu mensaje! Te contactaremos pronto.');
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
